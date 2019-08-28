@@ -4,8 +4,25 @@
 In dit repository zijn de modulewijzer, de opdrachten en de PowerPoint presentaties opgenomen die bij de module HWP01 (Hardware Programming) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
+
+## HWP01 Modulewijzer
+
+2019/2020 versie: [modulewijzer_HWP01_2019_2020.pdf](modulewijzer/modulewijzer_HWP01_2019_2020.pdf)
+
 ## Presentaties
-- Presentatie van week 1: [presentatie.pdf](presentaties/HWP01_WK1_2019.pdf)
+
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [presentatie_wk1.pdf](presentaties/HWP01_WK1_2019.pdf)| Presentatie van week 1  |
 
 ## Opdrachten
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/lab_work_v2e.pdf)
+
+## Extra Informatie
+informatie over het koppelen van Quartus met Modelsim [Integratie_quartus_met_modelsim.pdf](uitleg/Integratie Quartus en modelsim.pdf)
+
+## Andere Links
+
+http://g2384.github.io/work/VHDLformatter.html
+
+http://vhdl.lapinoo.net/testbench/tb.php
