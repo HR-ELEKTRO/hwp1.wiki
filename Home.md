@@ -19,6 +19,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/lab_work_v2e.pdf)
 
 ## Extra Informatie
+Specificaties van de DE1-SoC Development Board [DE1_SoC_specificaties.pdf](uitleg/DE1-SoC_User_manual_v.1.2.2.pdf)
 informatie over het koppelen van Quartus met Modelsim [Integratie_quartus_met_modelsim.pdf](uitleg/Integratie Quartus en modelsim.pdf)
 
 ## Andere Links
