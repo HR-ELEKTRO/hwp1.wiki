@@ -23,6 +23,10 @@ Specificaties van de DE1-SoC Development Board [DE1_SoC_specificaties.pdf](uitle
 
 informatie over het koppelen van Quartus met Modelsim [Integratie_quartus_met_modelsim.pdf](uitleg/Integratie Quartus en modelsim.pdf)
 
+FPGA pin assignments (.qsf) "made easy" : [pin_assignments.qsf](uitleg/pin_assignments.qsf)
+....te gebruiken om de I/O poortnamen van je top-level design te koppelen aan de pinnen van je FPGA: 
+
+
 ## Andere Links
 
 http://g2384.github.io/work/VHDLformatter.html
