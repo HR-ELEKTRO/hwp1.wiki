@@ -20,7 +20,7 @@ Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/la
 
 ## Extra Informatie
 
-License for the LITE edition is not required: [no_license_needed.pdf](uitleg/license_not_required.pdf)
+License for the LITE edition is not required: [no_license_needed.pdf](uitleg/license_not_required.txt)
 
 Specificaties van de DE1-SoC Development Board [DE1_SoC_specificaties.pdf](uitleg/DE1-SoC_User_manual_v.1.2.2.pdf)
 
