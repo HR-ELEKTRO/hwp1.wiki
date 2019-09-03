@@ -14,6 +14,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [presentatie_wk1.pdf](presentaties/HWP01_WK1_2019.pdf)| Presentatie van week 1  |
+| [presentatie_wk2.pdf](presentaties/HWP01_WK2_2019.pdf)| Presentatie van week 2  |
 
 ## Opdrachten
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/lab_work_v2e.pdf)
