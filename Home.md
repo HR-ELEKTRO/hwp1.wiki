@@ -23,7 +23,7 @@ Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/la
 
 Alleen via INTEL at fpgasoftware.intel.com/?edition=lite
 [[Bestand:uitleg/intel_download_quartus18_1.jpg|thumb| Intel download site]]
-
+![intel_download_quartus18_1.jpg](https://bitbucket.org/repo/ooRkXAz/images/1801045815-intel_download_quartus18_1.jpg)
 ## Extra Informatie
 
 License for the LITE edition is not required: [no_license_needed.pdf](uitleg/license_not_required.txt)
