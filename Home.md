@@ -19,7 +19,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Opdrachten
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/lab_work_v2e.pdf)
 
-## Download versie 18.0
+## Download versie 18.1
 
 Alleen via INTEL at fpgasoftware.intel.com/?edition=lite
 ![intel_download_quartus18_1.jpg](https://bitbucket.org/repo/ooRkXAz/images/1801045815-intel_download_quartus18_1.jpg)
