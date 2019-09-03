@@ -22,7 +22,7 @@ Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/la
 ## Download versie 18.0
 
 Alleen via INTEL at fpgasoftware.intel.com/?edition=lite
-[[File:uitleg/photo_intel_downloads.png|upright 0.25]| intel site]
+[[File:uitleg/intel_download_quartus18_1.jpg|upright 0.25]| intel site]
 
 ## Extra Informatie
 
