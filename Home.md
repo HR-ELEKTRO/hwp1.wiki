@@ -18,6 +18,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Opdrachten
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/lab_work_v2e.pdf)
 
+## Download versie 18.0
+
+Alleen via INTEL at fpgasoftware.intel.com/?edition=lite
+[[File:ùitleg/photo_intel_downloads|upright 0.25]| intel site]
+
 ## Extra Informatie
 
 License for the LITE edition is not required: [no_license_needed.pdf](uitleg/license_not_required.txt)
