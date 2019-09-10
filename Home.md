@@ -15,9 +15,10 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 |---|---|
 | [presentatie_wk1.pdf](presentaties/HWP01_WK1_2019.pdf)| Presentatie van week 1  |
 | [presentatie_wk2.pdf](presentaties/HWP01_WK2_2019.pdf)| Presentatie van week 2  |
+| [presentatie_wk3.pdf](presentaties/HWP01_WK3_2019.pdf)| Presentatie van week 3  |
 
 ## Opdrachten
-Alle opdrachten zijn in dit document te vinden: [lab_work_v2e.pdf](opdrachten/lab_work_v2e.pdf)
+Alle opdrachten zijn in dit document te vinden: [lab_work_v2.3.pdf](opdrachten/lab_work_v2.3.pdf)
 
 ## Download versie 18.1
 
