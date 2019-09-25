@@ -19,7 +19,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 | [presentatie_wk4.pdf](presentaties/HWP01_WK4_2019.pdf)| Presentatie van week 4  |
 
 ## Opdrachten
-Alle opdrachten zijn in dit document te vinden: [lab_work_v2.3.pdf](opdrachten/lab_work_v2.3.pdf)
+Alle opdrachten zijn in dit document te vinden: [lab_work_v2.4.pdf](opdrachten/lab_work_v2.4.pdf)
 
 ## Download versie 18.1
 
