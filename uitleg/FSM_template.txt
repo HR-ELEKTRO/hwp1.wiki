@@ -1,0 +1,56 @@
+-- Hogeschool Rotterdam
+-- J.W. Roeloffs
+-- <roelj@hr.nl>
+--
+-- Moore FSM.
+--
+
+-------------------------------------------------------------------------------
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+-------------------------------------------------------------------------------
+ENTITY <entity_name>  IS
+	PORT (clk, rst, enable : IN STD_LOGIC;
+			output : OUT STD_LOGIC_VECTOR(3 DOWNTO 0));
+END <entity_name> ;
+-------------------------------------------------------------------------------
+ARCHITECTURE behavior OF <entity_name> IS
+	TYPE state IS (IDLE, ONE, TWO, ...);
+	SIGNAL pr_state, nx_state : state;
+BEGIN
+-----------------------------Lower section of FSM:-----------------------------
+PROCESS(clk, rst)
+BEGIN
+	IF (rst='1') THEN
+		pr_state <= IDLE;
+	ELSIF (rising_edge(clk)) THEN
+		pr_state <= nx_state;
+	END IF;
+END PROCESS;
+-----------------------------Upper section of FSM:-----------------------------
+PROCESS(pr_state, enable)
+BEGIN
+	CASE pr_state IS
+	  WHEN IDLE =>
+		  output <= "0000";
+		  IF (enable='1') THEN
+			nx_state <= ONE;
+		  ELSE
+			nx_state <= IDLE;
+		  END IF;
+		WHEN ONE =>
+			output   <= "0001";
+			nx_state <= TWO;
+		WHEN TWO =>
+			output   <= "0010";
+			nx_state <= ...;
+		WHEN ... =>
+		  output <= "0011";
+		  nx_state <= ...;
+		WHEN OTHERS =>
+		  nx_state <= IDLE;
+	END CASE;
+END PROCESS;
+-------------------------------------------------------------------------------
+END behavior;
+-------------------------------------------------------------------------------
