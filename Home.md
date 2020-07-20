@@ -13,11 +13,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
-| [presentatie_wk1.pdf](presentaties/HWP01_WK1_2019.pdf)| Presentatie van week 1  |
-| [presentatie_wk2.pdf](presentaties/HWP01_WK2_2019.pdf)| Presentatie van week 2  |
-| [presentatie_wk3.pdf](presentaties/HWP01_WK3_2019.pdf)| Presentatie van week 3  |
-| [presentatie_wk4.pdf](presentaties/HWP01_WK4_2019.pdf)| Presentatie van week 4  |
-| [presentatie_wk5.pdf](presentaties/HWP01_WK5_2019.pdf)| Presentatie van week 5  |
+| [presentatie_wk1.pdf](presentaties/HWP01_WK1_2020.pdf)| Presentatie van week 1  |
+| [presentatie_wk2.pdf](presentaties/HWP01_WK2_2020.pdf)| Presentatie van week 2  |
+| [presentatie_wk3.pdf](presentaties/HWP01_WK3_2020.pdf)| Presentatie van week 3  |
+| [presentatie_wk4.pdf](presentaties/HWP01_WK4_2020.pdf)| Presentatie van week 4  |
+| [presentatie_wk5.pdf](presentaties/HWP01_WK5_2020.pdf)| Presentatie van week 5  |
 
 ## Opdrachten
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2.4.pdf](opdrachten/lab_work_v2.4.pdf)
