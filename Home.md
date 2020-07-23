@@ -26,12 +26,12 @@ Alle opdrachten zijn in dit document te vinden: [lab_work_v2.4.pdf](opdrachten/l
 
 Intel Quartus Prime Lite versies kunnen via de volgende links direct gedownload worden.
 
-Voor versie 18.1 : (5,8Gb .tar file)
+Voor versie 18.1 : (5,8Gb .tar file, maar de installatie zal iets van 18Gb nodig hebben)
 http://download.altera.com/akdlm/software/acdsinst/18.1std/625/ib_tar/Quartus-lite-18.1.0.625-window...
 
 Voor versie 19.1:
 http://download.altera.com/akdlm/software/acdsinst/19.1std/670/ib_tar/Quartus-lite-19.1.0.670-window...
-!
+! 
 
 By problemen, kan er via de Intel Forum mogelijk op een andere manier de S/W gedownload worden.
 https://community.intel.com/t5/Intel-Quartus-Prime-Software/Cannot-download-Quartus-Prime-Lite-Edition/m-p/655490
