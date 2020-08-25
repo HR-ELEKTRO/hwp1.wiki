@@ -20,7 +20,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 | [presentatie_wk5.pdf](presentaties/HWP01_WK5_2020.pdf)| Presentatie van week 5  |
 
 ## Opdrachten
-Alle opdrachten zijn in dit document te vinden: [lab_work_v2.4.pdf](opdrachten/lab_work_v2.4.pdf)
+Alle opdrachten zijn in dit document te vinden: [lab_work_v2.5.pdf](opdrachten/lab_work_v2.5.pdf)
 
 ## Download versie 18.1
 
