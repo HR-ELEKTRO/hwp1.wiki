@@ -3,11 +3,11 @@
 ## Introductie
 In dit repository zijn de modulewijzer, de opdrachten en de PowerPoint presentaties opgenomen die bij de module HWP01 (Hardware Programming) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
 
-De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/hwp01/issues) aan.
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak, als je ons feedback wilt geven, een [issue](https://bitbucket.org/HR_ELEKTRO/hwp01/issues) aan.
 
 ## HWP01 Modulewijzer
 
-2020/2021 versie: [modulewijzer_HWP01_2020_2021_v1.5.pdf](modulewijzer/modulewijzer_HWP01_2020_2021_v1.5.pdf)
+2021/2022 versie: [modulewijzer_HWP01_2021_2022_v1.5.pdf](modulewijzer/modulewijzer_HWP01_2020_2021_v1.5.pdf)
 
 ## Presentaties
 
@@ -20,7 +20,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 | [presentatie_wk5.pdf](presentaties/HWP01_WK5_2020.pdf)| Presentatie van week 5  |
 
 ## Opdrachten
-Alle opdrachten zijn in dit document te vinden: [lab_work_v2.5.pdf](opdrachten/lab_work_v2.5.pdf)
+Alle opdrachten zijn in dit document te vinden: [lab_work_v2.6.pdf](opdrachten/lab_work_v2.6.pdf)
 
 ## Download versie 18.1
 
