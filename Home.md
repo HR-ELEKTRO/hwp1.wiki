@@ -22,15 +22,16 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Opdrachten
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2.6.pdf](opdrachten/lab_work_v2.6.pdf)
 
-## Download versie 18.1
+## Benodigde software
 
-Intel Quartus Prime Lite versies kunnen via de volgende links direct gedownload worden.
+We maken bij HWP01 gebruik van:
 
-Voor versie 18.1 : (5,8Gb .tar file, maar de installatie zal iets van 18Gb nodig hebben)
-http://download.altera.com/akdlm/software/acdsinst/18.1std/625/ib_tar/Quartus-lite-18.1.0.625-window...
+- [Quartus Prime Lite Edition versie 18.1](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows). Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
+- ModelSim-Intel FPGA Edition, wordt automatisch geïnstalleerd als je Quartus Prime Lite Edition installeert.
+- [Cyclone V device support.](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows)
 
-Bij problemen, kan er via de Intel Forum mogelijk op een andere manier de S/W gedownload worden.
-https://community.intel.com/t5/Intel-Quartus-Prime-Software/Cannot-download-Quartus-Prime-Lite-Edition/m-p/655490
+De bovenstaande installatiebestanden kun je vinden in het [HWP01 Team](https://hrnl.sharepoint.com/sites/EAS-ELE_HWP01_2021-2022/Lesmateriaal/Forms/AllItems.aspx).
+
 ## Extra Informatie
 
 License for the LITE edition is not required: [no_license_needed.pdf](uitleg/license_not_required.txt)
