@@ -22,6 +22,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Opdrachten
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2.6.pdf](opdrachten/lab_work_v2.6.pdf)
 
+## Beoordeling en eindcijfer
+Alle opdrachten zullen worden beoordeeld. De weging en eindcijfer wordt hiermee bepaald: [Rubriek_HWP01.pdf](beoordeling/Rubriek_HWP01.pdf)
+
 ## Benodigde software
 
 We maken bij HWP01 gebruik van:
