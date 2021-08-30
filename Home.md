@@ -31,6 +31,7 @@ We maken bij HWP01 gebruik van:
 
 - [Quartus Prime Lite Edition versie 18.1](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows). Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
 - ModelSim-Intel FPGA Edition, wordt automatisch geïnstalleerd als je Quartus Prime Lite Edition installeert.
+- als ModelSim-Intel niet wordt geinstalleerd dan: http://download.altera.com/akdlm/software/acdsinst/18.1std/625/ib_installers/ModelSimSetup-18.1.0.625-windows.exe
 - [Cyclone V device support.](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows)
 
 De bovenstaande installatiebestanden kun je vinden in het [HWP01 Team](https://teams.microsoft.com/_#/school/files/Algemeen?threadId=19%3ADD5rqn1T8FLwzxGaPfavgqQJCS9_i5bt7BSbxgSIT241%40thread.tacv2&ctx=channel&context=Lesmateriaal&rootfolder=%252Fsites%252FEAS-ELE_HWP01_2021-2022%252FLesmateriaal) in de map *Lesmateriaal*.
