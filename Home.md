@@ -7,7 +7,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## HWP01 Modulewijzer
 
-2022/2023 versie: [modulewijzer_HWP01_2021_2022_v1.5.pdf](modulewijzer/modulewijzer_HWP01_2020_2021_v1.5.pdf)
+2022/2023 versie: [modulewijzer_HWP01_2022_2023_v1.5.pdf](modulewijzer/modulewijzer_HWP01_2020_2021_v1.5.pdf)
 
 ## Presentaties
 
