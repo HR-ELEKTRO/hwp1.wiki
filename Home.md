@@ -7,17 +7,17 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## HWP01 Modulewijzer
 
-2021/2022 versie: [modulewijzer_HWP01_2021_2022_v1.5.pdf](modulewijzer/modulewijzer_HWP01_2020_2021_v1.5.pdf)
+2022/2023 versie: [modulewijzer_HWP01_2021_2022_v1.5.pdf](modulewijzer/modulewijzer_HWP01_2020_2021_v1.5.pdf)
 
 ## Presentaties
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
-| [presentatie_wk1.pdf](presentaties/HWP01_WK1_2020.pdf)| Presentatie van week 1  |
-| [presentatie_wk2.pdf](presentaties/HWP01_WK2_2020.pdf)| Presentatie van week 2  |
-| [presentatie_wk3.pdf](presentaties/HWP01_WK3_2020.pdf)| Presentatie van week 3  |
-| [presentatie_wk4.pdf](presentaties/HWP01_WK4_2020.pdf)| Presentatie van week 4  |
-| [presentatie_wk5.pdf](presentaties/HWP01_WK5_2020.pdf)| Presentatie van week 5  |
+| [presentatie_wk1.pdf](presentaties/HWP01_WK1_2022.pdf)| Presentatie van week 1  |
+| [presentatie_wk2.pdf](presentaties/HWP01_WK2_2022.pdf)| Presentatie van week 2  |
+| [presentatie_wk3.pdf](presentaties/HWP01_WK3_2022.pdf)| Presentatie van week 3  |
+| [presentatie_wk4.pdf](presentaties/HWP01_WK4_2022.pdf)| Presentatie van week 4  |
+| [presentatie_wk5.pdf](presentaties/HWP01_WK5_2022.pdf)| Presentatie van week 5  |
 
 ## Opdrachten
 Alle opdrachten zijn in dit document te vinden: [lab_work_v2.6.pdf](opdrachten/lab_work_v2.6.pdf)
