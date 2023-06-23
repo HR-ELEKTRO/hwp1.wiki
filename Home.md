@@ -57,6 +57,7 @@ De onderstaande installatiebestanden kun je vinden in het HWP01 Team in het mapj
 We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=836). Deze krijg je te leen gedurende de hele minor.
 
 [DE1-SoC Board resources](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=836&PartNo=4)
+
 - [DE1-SoC User Manual revisie C](Docs/DE1-SoC_User_manual_revd.pdf) borden 1 t/m 15.
 - [DE1-SoC User Manual revisie G](Docs/DE1-SoC_User_manual_revf.pdf) borden 16 t/m 50.
 
