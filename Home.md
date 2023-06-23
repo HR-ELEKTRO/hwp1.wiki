@@ -23,11 +23,16 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 - Firefox: Type `about:config` in de adresbalk, zoek naar `browser.download.open_pdf_attachments_inline` en  zet deze optie op `true`.
 
+## Lab Work Handbook
+
+- [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook.pdf) om online te bekijken.
+- [Lab_Work_Handbook.pdf](Lab_Work_Handbook/Lab_Work_Handbook.pdf) om dubbelzijdig af te drukken.
+
 ## Weekplanning
 
 | Week | PowerPoint | Pdf | Opdrachten | Opmerkingen en verwijzingen |
 | ---- | ---------- | --- | ---------- | --------------------------- |
-| 1 | [HWP01_WK1.pptx](todo.md)<!-- (presentaties/HWP01_WK1.pptx) --> | [HWP01_WK1.pdf](todo.md)<!-- (presentaties/HWP01_WK1.pdf) --> | [Assignments_Week_1.pdf](Assignments/Assignments_Week_1.pdf) | |
+| 1 | [HWP01_WK1.pptx](todo.md)<!-- (presentaties/HWP01_WK1.pptx) --> | [HWP01_WK1.pdf](todo.md)<!-- (presentaties/HWP01_WK1.pdf) --> | [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) | |
 | 2 | [HWP01_WK2.pptx](todo.md)<!-- (presentaties/HWP01_WK2.pptx) --> | [HWP01_WK2.pdf](todo.md)<!-- (presentaties/HWP01_WK2.pdf) --> | [Assignments_Week_2.pdf](Assignments/Assignments_Week_2.pdf) | |
 | 3 | [HWP01_WK3.pptx](todo.md)<!-- (presentaties/HWP01_WK3.pptx) --> | [HWP01_WK3.pdf](todo.md)<!-- (presentaties/HWP01_WK3.pdf) --> | [Assignments_Week_3.pdf](Assignments/Assignments_Week_3.pdf) | |
 | 4 | [HWP01_WK4.pptx](todo.md)<!-- (presentaties/HWP01_WK4.pptx) --> | [HWP01_WK4.pdf](todo.md)<!-- (presentaties/HWP01_WK4.pdf) --> | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf) | |
