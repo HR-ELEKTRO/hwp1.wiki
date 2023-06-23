@@ -1,55 +1,69 @@
-# HWP01
+<!-- LTeX: language=nl -->
 
-## Introductie
-In dit repository zijn de modulewijzer, de opdrachten en de PowerPoint presentaties opgenomen die bij de module HWP01 (Hardware Programming) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
+# Programmeerbare Hardware
+
+In dit repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de cursus HWP01 (Hardware Programming) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
+
+**Let op! Deze wiki is nog niet volledig voor studiejaar 2023-2024.**
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak, als je ons feedback wilt geven, een [issue](https://bitbucket.org/HR_ELEKTRO/hwp01/issues) aan.
 
-## HWP01 Modulewijzer
+## Cursushandleiding
 
-2022/2023 versie: [modulewijzer_HWP01_2022_2023.pdf](modulewijzer/modulewijzer_HWP01_2022_2023.pdf)
+- [Cursushandleiding_HWP01_ebook.pdf](Cursushandleiding/Cursushandleiding_HWP01_ebook.pdf) om online te bekijken.
+- [Cursushandleiding_HWP01.pdf](Cursushandleiding/Cursushandleiding_HWP01.pdf) om dubbelzijdig af te drukken.
 
-## Presentaties
+## Voor je begint: pas je browserinstellingen aan!
 
-| Pdf | Opmerkingen en verwijzingen |
-|---|---|
-| [presentatie_wk1.pdf](presentaties/HWP01_WK1_2022.pdf)| Presentatie van week 1  |
-| [presentatie_wk2.pdf](presentaties/HWP01_WK2_2022.pdf)| Presentatie van week 2  |
-| [presentatie_wk3.pdf](presentaties/HWP01_WK3_2022.pdf)| Presentatie van week 3  |
-| [presentatie_wk4.pdf](presentaties/HWP01_WK4_2022.pdf)| Presentatie van week 4  |
-| [presentatie_wk5.pdf](presentaties/HWP01_WK5_2022.pdf)| Presentatie van week 5  |
+In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van links naar specifieke locaties in andere pdf-bestanden. Om dit te laten werken is het nodig om je browserinstellingen aan te passen.
 
-## Opdrachten
-Alle opdrachten zijn in dit document te vinden: [lab_work_v2.7.pdf](opdrachten/lab_work_v2.7.pdf)
+- Microsoft Edge: Installeer deze extensie: [https://microsoftedge.microsoft.com/addons/detail/pdf-reader/nhppiemcomgngbgdeffdgkhnkjlgpcdi](https://microsoftedge.microsoft.com/addons/detail/pdf-reader/nhppiemcomgngbgdeffdgkhnkjlgpcdi).
 
-## Beoordeling en eindcijfer
-Alle opdrachten zullen worden beoordeeld. De weging en eindcijfer wordt hiermee bepaald: [Rubriek_HWP01.pdf](beoordeling/Rubriek_HWP01.pdf)
+- Google Chrome: Installeer deze extensie: [https://chrome.google.com/webstore/detail/pdf-reader/ieepebpjnkhaiioojkepfniodjmjjihl](https://chrome.google.com/webstore/detail/pdf-reader/ieepebpjnkhaiioojkepfniodjmjjihl).
+
+- Firefox: Type `about:config` in de adresbalk, zoek naar `browser.download.open_pdf_attachments_inline` en  zet deze optie op `true`.
+
+## Weekplanning
+
+| Week | PowerPoint | Pdf | Opdrachten | Opmerkingen en verwijzingen |
+| ---- | ---------- | --- | ---------- | --------------------------- |
+| 1 | [HWP01_WK1.pptx](<!-- presentaties/HWP01_WK1.pptx -->todo.md) | [HWP01_WK1.pdf](<!-- presentaties/HWP01_WK1.pdf -->todo.md) | [Assignments_Week_1.pdf](<!-- Assignments/Assignments_Week_1.pdf -->todo.md) | |
+| 2 | [HWP01_WK2.pptx](<!-- presentaties/HWP01_WK2.pptx -->todo.md) | [HWP01_WK2.pdf](<!-- presentaties/HWP01_WK2.pdf -->todo.md) | [Assignments_Week_2.pdf](<!-- Assignments/Assignments_Week_2.pdf -->todo.md) | |
+| 3 | [HWP01_WK3.pptx](<!-- presentaties/HWP01_WK3.pptx -->todo.md) | [HWP01_WK3.pdf](<!-- presentaties/HWP01_WK3.pdf -->todo.md) | [Assignments_Week_3.pdf](<!-- Assignments/Assignments_Week_3.pdf -->todo.md) | |
+| 4 | [HWP01_WK4.pptx](<!-- presentaties/HWP01_WK4.pptx -->todo.md) | [HWP01_WK4.pdf](<!-- presentaties/HWP01_WK4.pdf -->todo.md) | [Assignments_Week_4.pdf](<!-- Assignments/Assignments_Week_4.pdf -->todo.md) | |
+| 5 | [HWP01_WK5.pptx](<!-- presentaties/HWP01_WK5.pptx -->todo.md) | [HWP01_WK5.pdf](<!-- presentaties/HWP01_WK5.pdf -->todo.md) | [Assignments_Week_5.pdf](<!-- Assignments/Assignments_Week_5.pdf -->todo.md) | |
+| 6 t/m 8 | | |Zie: Eindopdrachten | In week 6 t/m 8 wordt geen nieuwe theorie meer behandeld. |
+
+## Eindopdrachten
+
+Eindopdracht (ook te vinden in [BrightSpace](todo.md)): [Final_Assignments_2023.pdf](todo.md) met [Nakijkmodel 2022.pdf](todo.md)
 
 ## Benodigde software
 
-We maken bij HWP01 gebruik van:
+De onderstaande installatiebestanden kun je vinden in het HWP01 Team in het mapje "Lesmateriaal", ook bereikbaar via [Sharepoint](todo.md).
 
 - [Quartus Prime Lite Edition versie 18.1](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows). Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
 - ModelSim-Intel FPGA Edition, wordt automatisch geïnstalleerd als je Quartus Prime Lite Edition installeert.
-- als ModelSim-Intel niet wordt geinstalleerd dan: http://download.altera.com/akdlm/software/acdsinst/18.1std/625/ib_installers/ModelSimSetup-18.1.0.625-windows.exe
 - [Cyclone V device support.](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows)
+- [Intel FPGA Academic Program](https://ftp.intel.com/Public/Pub/fpgaup/pub/Intel_Material/18.1/intel_fpga_upds_setup.exe). Dit programma moet in het directory worden geïnstalleerd waar Quartus is geïnstalleerd. Bij het installeren moet bij “Computer Systems” alleen de DE1-SoC aangevinkt worden.
 
-De bovenstaande installatiebestanden kun je vinden in het [HWP01 Team](https://teams.microsoft.com/_#/school/files/Algemeen?threadId=19%3ADD5rqn1T8FLwzxGaPfavgqQJCS9_i5bt7BSbxgSIT241%40thread.tacv2&ctx=channel&context=Lesmateriaal&rootfolder=%252Fsites%252FEAS-ELE_HWP01_2021-2022%252FLesmateriaal) in de map *Lesmateriaal*.
+## Benodigde hardware
+
+We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=836). Deze krijg je te leen gedurende de hele minor.
+
+[DE1-SoC Board resources](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=836&PartNo=4)
+- [DE1-SoC User Manual revisie C](Docs/DE1-SoC_User_manual_revd.pdf) borden 1 t/m 15.
+- [DE1-SoC User Manual revisie G](Docs/DE1-SoC_User_manual_revf.pdf) borden 16 t/m 50.
+
 
 ## Extra Informatie
 
-License for the LITE edition is not required: [no_license_needed.pdf](uitleg/license_not_required.txt)
+- informatie over het koppelen van Quartus met Modelsim [Integratie_quartus_met_modelsim.pdf](todo.md)
 
-Specificaties van de DE1-SoC Development Board [DE1_SoC_specificaties.pdf](uitleg/DE1-SoC_User_manual_v.1.2.2.pdf)
+- FPGA pin assignments "made easy" : [DE1_SoC.qsf](https://bitbucket.org/HR_ELEKTRO/hwp01/raw/65adfd4a8783c0012592a079cff2deea63366d33/progs/DE1_SoC.qsf). Te gebruiken om de I/O poortnamen van je top-level design te koppelen aan de pinnen van je FPGA: 
 
-informatie over het koppelen van Quartus met Modelsim [Integratie_quartus_met_modelsim.pdf](uitleg/Integratie Quartus en modelsim.pdf)
-
-FPGA pin assignments (.qsf) "made easy" : [pin_assignments.qsf](uitleg/pin_assignments.qsf)
-....te gebruiken om de I/O poortnamen van je top-level design te koppelen aan de pinnen van je FPGA: 
-
-Voorbeeld van een Finite State Machine: [FSM_example](uitleg/FSM_template.txt)
-## Andere Links
+<!-- Voorbeeld van een Finite State Machine: [FSM_example](uitleg/FSM_template.txt)
 
 http://g2384.github.io/work/VHDLformatter.html
 
-http://vhdl.lapinoo.net/testbench/tb.php
+http://vhdl.lapinoo.net/testbench/tb.php -->
