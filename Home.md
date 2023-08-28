@@ -32,7 +32,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 | Week | PowerPoint | Pdf | Opdrachten | Opmerkingen en verwijzingen |
 | ---- | ---------- | --- | ---------- | --------------------------- |
-| 1 | [HWP01_WK1.pptx](todo.md)<!-- (presentaties/HWP01_WK1.pptx) --> | [HWP01_WK1.pdf](todo.md)<!-- (presentaties/HWP01_WK1.pdf) --> | [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) | |
+| 1 | [HWP01_WK1.pptx](presentaties/HWP01_WK1.pptx) | [HWP01_WK1.pdf](presentaties/HWP01_WK1.pdf) | [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) | |
 | 2 | [HWP01_WK2.pptx](todo.md)<!-- (presentaties/HWP01_WK2.pptx) --> | [HWP01_WK2.pdf](todo.md)<!-- (presentaties/HWP01_WK2.pdf) --> | [Assignments_Week_2.pdf](Assignments/Assignments_Week_2.pdf) | |
 | 3 | [HWP01_WK3.pptx](todo.md)<!-- (presentaties/HWP01_WK3.pptx) --> | [HWP01_WK3.pdf](todo.md)<!-- (presentaties/HWP01_WK3.pdf) --> | [Assignments_Week_3.pdf](Assignments/Assignments_Week_3.pdf) | |
 | 4 | [HWP01_WK4.pptx](todo.md)<!-- (presentaties/HWP01_WK4.pptx) --> | [HWP01_WK4.pdf](todo.md)<!-- (presentaties/HWP01_WK4.pdf) --> | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf) | |
@@ -50,7 +50,7 @@ De onderstaande installatiebestanden kun je vinden in het HWP01 Team in het mapj
 - [Quartus Prime Lite Edition versie 18.1](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows). Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
 - ModelSim-Intel FPGA Edition, wordt automatisch geïnstalleerd als je Quartus Prime Lite Edition installeert.
 - [Cyclone V device support.](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows)
-- [Intel FPGA Academic Program](https://ftp.intel.com/Public/Pub/fpgaup/pub/Intel_Material/18.1/intel_fpga_upds_setup.exe). Dit programma moet in het directory worden geïnstalleerd waar Quartus is geïnstalleerd. Bij het installeren moet bij “Computer Systems” alleen de DE1-SoC aangevinkt worden.
+- [Intel FPGA Academic Program](https://ftp.intel.com/Public/Pub/fpgaup/pub/Intel_Material/18.1/intel_fpga_upds_setup.exe). Dit programma moet in het directory worden geïnstalleerd waar Quartus is geïnstalleerd. Bij het installeren moet bij “Computer Systems” alleen de DE1-SoC aangevinkt worden. **Server lijkt op dit moment niet te functioneren**
 
 ## Benodigde hardware
 
