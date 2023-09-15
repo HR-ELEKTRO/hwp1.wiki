@@ -35,7 +35,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 | 1 | [HWP01_WK1.pptx](presentaties/HWP01_WK1.pptx) | [HWP01_WK1.pdf](presentaties/HWP01_WK1.pdf) | [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) | |
 | 2 | [HWP01_WK2.pptx](presentaties/HWP01_WK2.pptx) | [HWP01_WK2.pdf](presentaties/HWP01_WK2.pdf) | [Assignments_Week_2.pdf](Assignments/Assignments_Week_2.pdf) | |
 | 3 | [HWP01_WK3.pptx](presentaties/HWP01_WK3.pptx) | [HWP01_WK3.pdf](presentaties/HWP01_WK3.pdf) | [Assignments_Week_3.pdf](Assignments/Assignments_Week_3.pdf) | |
-| 4 | [HWP01_WK4.pptx](todo.md)<!-- (presentaties/HWP01_WK4.pptx) --> | [HWP01_WK4.pdf](todo.md)<!-- (presentaties/HWP01_WK4.pdf) --> | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf) | |
+| 4 | [HWP01_WK4.pptx](presentaties/HWP01_WK4.pptx) | [HWP01_WK4.pdf](presentaties/HWP01_WK4.pdf) | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf) | |
 | 5 | [HWP01_WK5.pptx](todo.md)<!-- (presentaties/HWP01_WK5.pptx) --> | [HWP01_WK5.pdf](todo.md)<!-- (presentaties/HWP01_WK5.pdf) --> | [Assignments_Week_5.pdf](Assignments/Assignments_Week_5.pdf) | |
 | 6 t/m 8 | | |Zie: Eindopdrachten | In week 6 t/m 8 wordt geen nieuwe theorie meer behandeld. |
 
