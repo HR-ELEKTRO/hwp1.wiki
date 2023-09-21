@@ -1,56 +1,62 @@
--- Hogeschool Rotterdam
--- J.W. Roeloffs
--- <roelj@hr.nl>
---
--- Moore FSM.
---
+library ieee;
+use ieee.std_logic_1164.all;
 
--------------------------------------------------------------------------------
-LIBRARY ieee;
-USE ieee.std_logic_1164.all;
--------------------------------------------------------------------------------
-ENTITY <entity_name>  IS
-	PORT (clk, rst, enable : IN STD_LOGIC;
-			output : OUT STD_LOGIC_VECTOR(3 DOWNTO 0));
-END <entity_name> ;
--------------------------------------------------------------------------------
-ARCHITECTURE behavior OF <entity_name> IS
-	TYPE state IS (IDLE, ONE, TWO, ...);
-	SIGNAL pr_state, nx_state : state;
-BEGIN
------------------------------Lower section of FSM:-----------------------------
-PROCESS(clk, rst)
-BEGIN
-	IF (rst='1') THEN
-		pr_state <= IDLE;
-	ELSIF (rising_edge(clk)) THEN
-		pr_state <= nx_state;
-	END IF;
-END PROCESS;
------------------------------Upper section of FSM:-----------------------------
-PROCESS(pr_state, enable)
-BEGIN
-	CASE pr_state IS
-	  WHEN IDLE =>
-		  output <= "0000";
-		  IF (enable='1') THEN
-			nx_state <= ONE;
-		  ELSE
-			nx_state <= IDLE;
-		  END IF;
-		WHEN ONE =>
-			output   <= "0001";
-			nx_state <= TWO;
-		WHEN TWO =>
-			output   <= "0010";
-			nx_state <= ...;
-		WHEN ... =>
-		  output <= "0011";
-		  nx_state <= ...;
-		WHEN OTHERS =>
-		  nx_state <= IDLE;
-	END CASE;
-END PROCESS;
--------------------------------------------------------------------------------
-END behavior;
--------------------------------------------------------------------------------
+entity fsm is
+	port (
+        clk, rst: in std_ulogic;
+        input1, input2, ...: in std_ulogic;
+        output1, output2, ...: out std_ulogic
+    );
+end fsm;
+
+architecture behavior of fsm is
+	type state_type is (idle, state1, state2, ...);
+	signal pr_state, nx_state: state_type;
+begin
+
+    process(clk, rst)
+    begin
+        if rst then
+            pr_state <= idle;
+        elsif (rising_edge(clk)) then
+            pr_state <= nx_state;
+        end if;
+    end process;
+
+    process(all)
+    begin
+        case pr_state is
+          when idle =>
+              if input1 then
+                nx_state <= state1;
+              else
+                nx_state <= state2;
+              end if;
+            when state1 =>
+                nx_state <= state2;
+            when state2 =>
+                ...;
+            when ... =>
+                ...;
+        end case;
+    end process;
+
+    process(all)
+    begin
+        case pr_state is
+            when idle =>
+                output1 <= '0';
+                output2 <= '0';
+                ... 
+            when state1 =>
+                output1 <= '0';
+                output2 <= '1';
+                ... 
+            when state2 =>
+                ...;
+            when ... =>
+                ...;
+        end case;
+    end process;
+
+end architecture;
