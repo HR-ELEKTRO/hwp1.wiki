@@ -18,7 +18,7 @@ begin
     begin
         if rst then
             pr_state <= idle;
-        elsif (rising_edge(clk)) then
+        elsif rising_edge(clk) then
             pr_state <= nx_state;
         end if;
     end process;

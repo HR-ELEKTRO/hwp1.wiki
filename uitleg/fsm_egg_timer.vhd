@@ -22,7 +22,7 @@ begin
 	begin
 		if reset then
 			present_state <= idle;
-		elsif (rising_edge(clk)) then
+		elsif rising_edge(clk) then
 			present_state <= next_state;
 		end if;
 	end process;
