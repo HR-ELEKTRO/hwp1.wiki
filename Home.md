@@ -36,7 +36,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 | 2 | [HWP01_WK2.pptx](presentaties/HWP01_WK2.pptx) | [HWP01_WK2.pdf](presentaties/HWP01_WK2.pdf) | [Assignments_Week_2.pdf](Assignments/Assignments_Week_2.pdf) | |
 | 3 | [HWP01_WK3.pptx](presentaties/HWP01_WK3.pptx) | [HWP01_WK3.pdf](presentaties/HWP01_WK3.pdf) | [Assignments_Week_3.pdf](Assignments/Assignments_Week_3.pdf) | |
 | 4 | [HWP01_WK4.pptx](presentaties/HWP01_WK4.pptx) | [HWP01_WK4.pdf](presentaties/HWP01_WK4.pdf) | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf) | |
-| 5 | [HWP01_WK5.pptx](todo.md)<!-- (presentaties/HWP01_WK5.pptx) --> | [HWP01_WK5.pdf](todo.md)<!-- (presentaties/HWP01_WK5.pdf) --> | [Assignments_Week_5.pdf](Assignments/Assignments_Week_5.pdf) | |
+| 5 | [HWP01_WK5.pptx](todo.md)<!-- (presentaties/HWP01_WK5.pptx) --> | [HWP01_WK5.pdf](todo.md)<!-- (presentaties/HWP01_WK5.pdf) --> | [Assignments_Week_5.pdf](Assignments/Assignments_Week_5.pdf) | [fsm_egg_timer.vhd](uitleg/fsm_egg_timer.vhd)|
 | 6 t/m 8 | | |Zie: Eindopdrachten | In week 6 t/m 8 wordt geen nieuwe theorie meer behandeld. |
 
 ## Eindopdrachten
@@ -64,7 +64,7 @@ We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.
 
 ## Extra Informatie
 
-- informatie over het koppelen van Quartus met Modelsim [Integratie_quartus_met_modelsim.pdf](todo.md)
+- Informatie over het koppelen van Quartus met Modelsim [Integratie_quartus_met_modelsim.pdf](todo.md)
 - FPGA pin assignments "made easy" : [DE1_SoC.qsf](https://bitbucket.org/HR_ELEKTRO/hwp01/raw/65adfd4a8783c0012592a079cff2deea63366d33/progs/DE1_SoC.qsf). Te gebruiken om de I/O poortnamen van je top-level design te koppelen aan de pinnen van je FPGA.
 - Template voor een Finite State Machine: [FSM_template](uitleg/FSM_template.txt).
 - ...
