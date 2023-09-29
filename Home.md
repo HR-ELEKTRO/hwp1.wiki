@@ -41,7 +41,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 ## Eindopdrachten
 
-Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/30044)): [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nakijkmodel 2023.pdf](todo.md)
+Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/30044)): [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nakijkmodel_2023.pdf](beoordeling/Nakijkmodel_2023.pdf).
 
 ## Benodigde software
 
