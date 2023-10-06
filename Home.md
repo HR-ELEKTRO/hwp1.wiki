@@ -68,6 +68,7 @@ We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.
 - FPGA pin assignments "made easy" : [DE1_SoC.qsf](https://bitbucket.org/HR_ELEKTRO/hwp01/raw/65adfd4a8783c0012592a079cff2deea63366d33/progs/DE1_SoC.qsf). Te gebruiken om de I/O poortnamen van je top-level design te koppelen aan de pinnen van je FPGA.
 - Template voor een Finite State Machine: [FSM_template](uitleg/FSM_template.txt).
 - [Why latches are bad and how to avoid them](https://vhdlwhiz.com/why-latches-are-bad/).
+- [Understanding Metastability in FPGAs](https://www.altera.com/en_US/pdfs/literature/wp/wp-01082-quartus-ii-metastability.pdf).
 - ...
 
 <!-- 
