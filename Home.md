@@ -50,7 +50,7 @@ De onderstaande installatiebestanden kun je vinden in het HWP01 Team in het mapj
 - [Quartus Prime Lite Edition versie 18.1](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows). Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
 - ModelSim-Intel FPGA Edition, wordt automatisch geïnstalleerd als je Quartus Prime Lite Edition installeert.
 - [Cyclone V device support.](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows)
-- [Intel FPGA Academic Program](https://ftp.intel.com/Public/Pub/fpgaup/pub/Intel_Material/18.1/intel_fpga_upds_setup.exe). Dit programma moet in het directory worden geïnstalleerd waar Quartus is geïnstalleerd. Bij het installeren moet bij “Computer Systems” alleen de DE1-SoC aangevinkt worden. **Server lijkt op dit moment niet te functioneren**
+- [Intel FPGA Academic Program](https://bitbucket.org/HR_ELEKTRO/csc10/downloads/intel_fpga_upds_setup.exe). Dit programma moet in het directory worden geïnstalleerd waar Quartus is geïnstalleerd. Bij het installeren moet bij “Computer Systems” alleen de DE1-SoC aangevinkt worden.
 
 ## Benodigde hardware
 
