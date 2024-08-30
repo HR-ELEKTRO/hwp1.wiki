@@ -4,8 +4,6 @@
 
 In dit repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de cursus HWP01 (Hardware Programming) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
 
-**Let op! Deze wiki is nog niet volledig voor studiejaar 2023-2024.**
-
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak, als je ons feedback wilt geven, een [issue](https://bitbucket.org/HR_ELEKTRO/hwp01/issues) aan.
 
 ## Cursushandleiding
@@ -23,6 +21,10 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 - Firefox: Type `about:config` in de adresbalk, zoek naar `browser.download.open_pdf_attachments_inline` en  zet deze optie op `true`.
 
+## Software
+
+Hoe je de bij HWP01 te gebruiken software kunt installeren vind je [hier](installatie_software.md).
+
 ## Lab Work Handbook
 
 - [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook.pdf) om online te bekijken.
@@ -30,18 +32,18 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 ## Weekplanning
 
-| Week | PowerPoint | Pdf | Opdrachten | Opmerkingen en verwijzingen |
-| ---- | ---------- | --- | ---------- | --------------------------- |
-| 1 | [HWP01_WK1.pptx](presentaties/HWP01_WK1.pptx) | [HWP01_WK1.pdf](presentaties/HWP01_WK1.pdf) | [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) | |
-| 2 | [HWP01_WK2.pptx](presentaties/HWP01_WK2.pptx) | [HWP01_WK2.pdf](presentaties/HWP01_WK2.pdf) | [Assignments_Week_2.pdf](Assignments/Assignments_Week_2.pdf) | |
-| 3 | [HWP01_WK3.pptx](presentaties/HWP01_WK3.pptx) | [HWP01_WK3.pdf](presentaties/HWP01_WK3.pdf) | [Assignments_Week_3.pdf](Assignments/Assignments_Week_3.pdf) | |
-| 4 | [HWP01_WK4.pptx](presentaties/HWP01_WK4.pptx) | [HWP01_WK4.pdf](presentaties/HWP01_WK4.pdf) | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf) | |
-| 5 | [HWP01_WK5.pptx](presentaties/HWP01_WK5.pptx) | [HWP01_WK5.pdf](presentaties/HWP01_WK5.pdf) | [Assignments_Week_5.pdf](Assignments/Assignments_Week_5.pdf) | [fsm_egg_timer.vhd](uitleg/fsm_egg_timer.vhd)|
-| 6 t/m 8 | | |Zie: Eindopdrachten | In week 6 t/m 8 wordt geen nieuwe theorie meer behandeld. |
+| Week    | PowerPoint                                    | Pdf                                         | Opdrachten                                                                   | Opmerkingen en verwijzingen                               |
+| ------- | --------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------- |
+| 1       | [HWP01_WK1.pptx](presentaties/HWP01_WK1.pptx) | [HWP01_WK1.pdf](presentaties/HWP01_WK1.pdf) | [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) |                                                           |
+| 2       | [HWP01_WK2.pptx](presentaties/HWP01_WK2.pptx) | [HWP01_WK2.pdf](presentaties/HWP01_WK2.pdf) | [Assignments_Week_2.pdf](Assignments/Assignments_Week_2.pdf)                 |                                                           |
+| 3       | [HWP01_WK3.pptx](presentaties/HWP01_WK3.pptx) | [HWP01_WK3.pdf](presentaties/HWP01_WK3.pdf) | [Assignments_Week_3.pdf](Assignments/Assignments_Week_3.pdf)                 |                                                           |
+| 4       | [HWP01_WK4.pptx](presentaties/HWP01_WK4.pptx) | [HWP01_WK4.pdf](presentaties/HWP01_WK4.pdf) | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf)                 |                                                           |
+| 5       | [HWP01_WK5.pptx](presentaties/HWP01_WK5.pptx) | [HWP01_WK5.pdf](presentaties/HWP01_WK5.pdf) | [Assignments_Week_5.pdf](Assignments/Assignments_Week_5.pdf)                 | [fsm_egg_timer.vhd](uitleg/fsm_egg_timer.vhd)             |
+| 6 t/m 8 |                                               |                                             | Zie: Eindopdrachten                                                          | In week 6 t/m 8 wordt geen nieuwe theorie meer behandeld. |
 
 ## Eindopdrachten
 
-Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/30044)): [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nakijkmodel_2023.pdf](beoordeling/Nakijkmodel_2023.pdf).
+Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/112075)): [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nakijkmodel_2024.pdf](beoordeling/Nakijkmodel_2024.pdf).
 
 ## Benodigde software
 
@@ -62,7 +64,8 @@ We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.
 - [DE1-SoC Schematics revisie C](docs/DE1-SoC_schematics_revc.pdf) borden 1 t/m 15.
 - [DE1-SoC User Manual revisie G](docs/DE1-SoC_User_manual_revf.pdf) borden 16 t/m 50.
 - [DE1-SoC Schematics revisie G](docs/DE1-SoC_Schematics_revf.pdf) borden 16 t/m 50.
-
+- [DE1-SoC User Manual revisie H](docs/DE1-SoC_User_manual_revh.pdf) borden 51 t/m 75.
+- [DE1-SoC Schematics revisie H](docs/DE1-SoC_Schematics_revh.pdf) borden 51 t/m 75.
 
 ## Extra Informatie
 
