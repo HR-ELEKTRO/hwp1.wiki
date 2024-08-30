@@ -21,9 +21,29 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 - Firefox: Type `about:config` in de adresbalk, zoek naar `browser.download.open_pdf_attachments_inline` en  zet deze optie op `true`.
 
-## Software
+## Benodigde software
 
-Hoe je de bij HWP01 te gebruiken software kunt installeren vind je [hier](installatie_software.md).
+We maken bij HWP01 gebruik van de volgende software:
+- Quartus Prime Lite Edition versie 18.1 met Cyclone V device support. Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
+- ModelSim - Intel FPGA Edition.
+- Intel FPGA Academic Program.
+
+Hoe je deze software kunt installeren vind je [hier](installatie_software.md).
+
+## Benodigde hardware
+
+We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=836). Deze krijg je te leen gedurende de hele minor.
+
+[DE1-SoC Board resources](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=836&PartNo=4)
+
+- [DE1-SoC User Manual revisie C](docs/DE1-SoC_User_manual_revc.pdf) borden 1 t/m 15.
+- [DE1-SoC Schematics revisie C](docs/DE1-SoC_schematics_revc.pdf) borden 1 t/m 15.
+- [DE1-SoC User Manual revisie G](docs/DE1-SoC_User_manual_revf.pdf) borden 16 t/m 50.
+- [DE1-SoC Schematics revisie G](docs/DE1-SoC_Schematics_revf.pdf) borden 16 t/m 50.
+- [DE1-SoC User Manual revisie H](docs/DE1-SoC_User_manual_revh.pdf) borden 51 t/m 75.
+- [DE1-SoC Schematics revisie H](docs/DE1-SoC_Schematics_revh.pdf) borden 51 t/m 75.
+
+
 
 ## Lab Work Handbook
 
@@ -43,29 +63,7 @@ Hoe je de bij HWP01 te gebruiken software kunt installeren vind je [hier](instal
 
 ## Eindopdrachten
 
-Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/112075)): [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nakijkmodel_2024.pdf](beoordeling/Nakijkmodel_2024.pdf).
-
-## Benodigde software
-
-De onderstaande installatiebestanden kun je vinden in het HWP01 Team in het mapje "Lesmateriaal", ook bereikbaar via [Sharepoint](todo.md).
-
-- [Quartus Prime Lite Edition versie 18.1](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows). Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
-- ModelSim-Intel FPGA Edition, wordt automatisch geïnstalleerd als je Quartus Prime Lite Edition installeert.
-- [Cyclone V device support.](https://fpgasoftware.intel.com/18.1/?edition=lite&platform=windows)
-- [Intel FPGA Academic Program](https://bitbucket.org/HR_ELEKTRO/csc10/downloads/intel_fpga_upds_setup.exe). Dit programma moet in het directory worden geïnstalleerd waar Quartus is geïnstalleerd. Bij het installeren moet bij “Computer Systems” alleen de DE1-SoC aangevinkt worden.
-
-## Benodigde hardware
-
-We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=836). Deze krijg je te leen gedurende de hele minor.
-
-[DE1-SoC Board resources](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=836&PartNo=4)
-
-- [DE1-SoC User Manual revisie C](docs/DE1-SoC_User_manual_revc.pdf) borden 1 t/m 15.
-- [DE1-SoC Schematics revisie C](docs/DE1-SoC_schematics_revc.pdf) borden 1 t/m 15.
-- [DE1-SoC User Manual revisie G](docs/DE1-SoC_User_manual_revf.pdf) borden 16 t/m 50.
-- [DE1-SoC Schematics revisie G](docs/DE1-SoC_Schematics_revf.pdf) borden 16 t/m 50.
-- [DE1-SoC User Manual revisie H](docs/DE1-SoC_User_manual_revh.pdf) borden 51 t/m 75.
-- [DE1-SoC Schematics revisie H](docs/DE1-SoC_Schematics_revh.pdf) borden 51 t/m 75.
+Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/112075)): *Volgt nog* <!--[Assignments_Final.pdf](Assignments/Assignments_Final.pdf)--> met [Nakijkmodel_2024.pdf](beoordeling/Nakijkmodel_2024.pdf).
 
 ## Extra Informatie
 
