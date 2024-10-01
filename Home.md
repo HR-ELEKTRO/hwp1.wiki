@@ -28,7 +28,7 @@ We maken bij HWP01 gebruik van de volgende software:
 - ModelSim - Intel FPGA Edition.
 - Intel FPGA Academic Program.
 
-Hoe je deze software kunt installeren vind je [hier](installatie_software.md).
+Hoe je deze software kunt installeren vind je [hier](installatie_software).
 
 ## Benodigde hardware
 
@@ -67,7 +67,8 @@ Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/
 
 ## Extra Informatie
 
-- Informatie over het koppelen van Quartus met Modelsim [Integratie_quartus_met_modelsim.pdf](todo.md)
+- [Een project kopiëren in Quartus](Quartus_copy_project.md)
+- [Informatie over het runnen van ModelSim vanuit Quartus](Integratie_quartus_met_modelsim.md).
 - FPGA pin assignments "made easy" : [DE1_SoC.qsf](https://bitbucket.org/HR_ELEKTRO/hwp01/raw/65adfd4a8783c0012592a079cff2deea63366d33/progs/DE1_SoC.qsf). Te gebruiken om de I/O poortnamen van je top-level design te koppelen aan de pinnen van je FPGA.
 - Template voor een Finite State Machine: [FSM_template](uitleg/FSM_template.txt).
 - [Why latches are bad and how to avoid them](https://vhdlwhiz.com/why-latches-are-bad/).
