@@ -63,7 +63,7 @@ We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.
 
 ## Eindopdrachten
 
-Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/112075)): *Volgt nog* <!--[Assignments_Final.pdf](Assignments/Assignments_Final.pdf)--> met [Nakijkmodel_2024.pdf](beoordeling/Nakijkmodel_2024.pdf).
+Eindopdracht (ook te vinden in [BrightSpace](https://brightspace.hr.nl/d2l/home/112075)): <!--*Volgt nog*-->[Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nakijkmodel_2024.pdf](beoordeling/Nakijkmodel_2024.pdf).
 
 ## Extra Informatie
 
