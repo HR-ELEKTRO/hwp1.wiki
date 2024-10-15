@@ -1,3 +1,7 @@
+# Gebruik ModelSim vanuit VSCode
+
+*Onderstaande handleiding is gemaakt door Joran Klaui met hulp van Kees van Voorthuizen, studenten in de minor ES in 2024-2025, waarvoor dank!*
+
 De ModelSim interface is vrij beperkt en traag, je kan er dus ook voor kiezen om gebruik te maken van Visual Studio Code om VHDL te schrijven. Je moet echter nog wel de ModelSim GUI gebruiken om de Waveform Viewer uit te lezen.
 
 ![Voorbeeld VHDL in VScode](Integratie_vscode_met_modelsim_01.png)
@@ -10,7 +14,7 @@ Om de volgende stappen te volgen moet je eerst de [Installatiehandleiding](insta
 
 ![Gebruikte extensies](Integratie_vscode_met_modelsim_02.png)
 
-2. Open met VSCode de folder waarin je wilt werken. Maak hierin een subfolder aan met de naam '.vscode' en sla hierin de bestanden  [tasks.json](vscode_templates/tasks.json) en [launch.json](vscode_templates/launch.json) op.
+2. Open met VSCode de folder waarin je wilt werken. Maak hierin een subfolder aan met de naam '.vscode' en sla hierin de bestanden [tasks.json](vscode_templates/tasks.json) en [launch.json](vscode_templates/launch.json) op.
 
 ![Voorbeeld .vscode folder](Integratie_vscode_met_modelsim_03.png)
 
