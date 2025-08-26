@@ -1,0 +1,6 @@
+Latches toevoegen aan week 4 of week 5.
+
+Week 5 -> Foutje maken in het FSM template en dan latches laten zien.
+
+Het verschil tussen signals en variabelen laten zien in een process
+	- meerdere lagen signalen achter elkaar veroorzaakt een cycle delay per laag.
