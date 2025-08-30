@@ -16,14 +16,13 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van links naar specifieke locaties in andere pdf-bestanden. Om dit te laten werken is het nodig om je browserinstellingen aan te passen.
 
 - Microsoft Edge: Installeer deze extensie: [https://microsoftedge.microsoft.com/addons/detail/pdf-reader/nhppiemcomgngbgdeffdgkhnkjlgpcdi](https://microsoftedge.microsoft.com/addons/detail/pdf-reader/nhppiemcomgngbgdeffdgkhnkjlgpcdi).
-
 - Google Chrome: Installeer deze extensie: [https://chrome.google.com/webstore/detail/pdf-reader/ieepebpjnkhaiioojkepfniodjmjjihl](https://chrome.google.com/webstore/detail/pdf-reader/ieepebpjnkhaiioojkepfniodjmjjihl).
-
 - Firefox: Type `about:config` in de adresbalk, zoek naar `browser.download.open_pdf_attachments_inline` en  zet deze optie op `true`.
 
 ## Benodigde software
 
 We maken bij HWP01 gebruik van de volgende software:
+
 - Quartus Prime Lite Edition versie 18.1 met Cyclone V device support. Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
 - ModelSim - Intel FPGA Edition.
 - Intel FPGA Academic Program.
