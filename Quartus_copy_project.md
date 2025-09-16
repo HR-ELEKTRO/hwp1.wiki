@@ -13,7 +13,7 @@ In deze handleiding wordt stap voor stap uitgelegd hoe je het project `assignmen
 
 ![](Quartus_copy_project_02.png)
 
-3. Als je zeker weet dat de naam die je bij "New project name" hebt ingevuld nog net bestaat, klik dan op "Yes".
+3. Als je zeker weet dat de naam die je bij "New project name" hebt ingevuld nog niet bestaat, klik dan op "Yes".
 
 ![](Quartus_copy_project_03.png)
 
@@ -31,4 +31,3 @@ In deze handleiding wordt stap voor stap uitgelegd hoe je het project `assignmen
 6. Vul bij "Revision name" de nieuwe naam van het project in en klik op "OK":
 
 ![](Quartus_copy_project_06.png)
-
