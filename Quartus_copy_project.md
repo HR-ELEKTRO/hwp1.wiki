@@ -8,7 +8,7 @@ In deze handleiding wordt stap voor stap uitgelegd hoe je het project `assignmen
 ![](Quartus_copy_project_01.png)
 
 2. Quartus wil het nieuwe project in een andere directory plaatsen. 
-   Het is (bij het practicum HWP01) handiger om alle projecten in hetzelfde directory te plaatsen. Alle componenten komen dan in dezelfde library (`work`) en kunnen dan eenvoudig herbruikt worden.
+   Het is (bij het practicum HWP1) handiger om alle projecten in hetzelfde directory te plaatsen. Alle componenten komen dan in dezelfde library (`work`) en kunnen dan eenvoudig herbruikt worden.
    Verwijder de `_copy` bij het "Destination directory" en vul een nieuwe projectnaam in bij "New project name":
 
 ![](Quartus_copy_project_02.png)

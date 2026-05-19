@@ -8,7 +8,7 @@ De file "assignment2.vhd" bevat de top-level beschrijving waarin de 7-segment de
 
 ![](Integratie_quartus_met_modelsim_01.png)
 
-Een testbench om de 7-segment decoder te testen is beschikbaar in de file [assignment2_tb.vhd](https://bitbucket.org/HR_ELEKTRO/hwp01/raw/master/progs/assignment2_tb.vhd).
+Een testbench om de 7-segment decoder te testen is beschikbaar in de file [assignment2_tb.vhd](https://raw.githubusercontent.com/HR-ELEKTRO/hwp1/refs/heads/main/progs/assignment2_tb.vhd).
 
 Deze testbench kan vanuit Quartus worden uitgevoerd door de volgende stappen te volgen:
 

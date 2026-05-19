@@ -1,6 +1,6 @@
 # Installatiehandleiding 
 
-Op deze pagina vind je een beknopte handleiding om de voor HWP01 benodigde software te installeren op je eigen pc.
+Op deze pagina vind je een beknopte handleiding om de voor HWP1 benodigde software te installeren op je eigen pc.
 
 De volgende software moet geïnstalleerd worden.
 
@@ -13,7 +13,7 @@ Deze *Integrated Development Environment* (IDE) ga je gebruiken hardware te conf
 Je kunt deze IDE gebruiken onder Windows en Linux.
 Deze handleiding beschrijft hoe je Quartus installeert op Windows.
 
-1. Download de installatiebestanden *cyclonev-18.1.0.625.qdz* en *QuartusLiteSetup-18.1.0.625-windows.exe* vanuit de map *Lesmateriaal* van het MS-Team voor HWP01.
+1. Download de installatiebestanden *cyclonev-18.1.0.625.qdz* en *QuartusLiteSetup-18.1.0.625-windows.exe* vanuit de map *Lesmateriaal* van het MS-Team voor HWP1.
 
 ![](Install_Quartus_18_1_00.png)
 
@@ -63,7 +63,7 @@ Als Quartus correct opstart, dan kun je het programma afsluiten. Vraag bij insta
 
 Deze *Simulatie tool* ga je gebruiken om de VHDL-code, waarmee je de hardware op de FPGA van het DE1-SoC board gaat configureren, te ontwikkelen en te testen.
 
-1. Download het installatiebestand *ModelSimSetup-18.1.0.625-windows.exe* vanuit de map *Lesmateriaal* van het MS-Team voor HWP01.
+1. Download het installatiebestand *ModelSimSetup-18.1.0.625-windows.exe* vanuit de map *Lesmateriaal* van het MS-Team voor HWP1.
 
 2. Voer het bestand *ModelSimSetup-18.1.0.625-windows.exe* uit.
 
@@ -95,9 +95,9 @@ Klik op *Finish* om de installatie af te ronden.
 
 ## Intel University Program Design Suite
 
-In deze design suite zijn componenten te vinden die je pas bij het vervolgvak van HWP01 genaamd [CSC10](https://bitbucket.org/HR_ELEKTRO/csc10/wiki/Home) nodig hebt. Het is handig om deze software nu alvast te installeren.
+In deze design suite zijn componenten te vinden die je pas bij het vervolgvak van HWP1 genaamd [CSC1](https://github.com/HR-ELEKTRO/csc1/wiki) nodig hebt. Het is handig om deze software nu alvast te installeren.
 
-1. Download het installatiebestand *intel_fpga_upds_setup.exe* vanuit de map *Lesmateriaal* van het MS-Team voor HWP01.
+1. Download het installatiebestand *intel_fpga_upds_setup.exe* vanuit de map *Lesmateriaal* van het MS-Team voor HWP1.
    
 2. Voer het bestand *intel_fpga_upds_setup.exe* uit.
 

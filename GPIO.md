@@ -1,7 +1,7 @@
 # Gebruik van de GPIO-pinnen van de DE1-SoC
-De DE1-SoC heeft maar liefst 72 General Purpose Input Output (GPIO) pinnen die je kunt gebruiken voor in- en output van digitale signalen (3.3 V). Deze pinnen zijn te vinden aan de rechterkant van het bord, als twee 40-pin headers. Zie [paragraaf 3.6.3 van de User Manual van de DE1-SoC](https://bytebucket.org/HR_ELEKTRO/hwp01/wiki/docs/DE1-SoC_User_manual_revh.pdf?rev=045cd17b00f5afc8095e7e8d1adb055678ae834e#%5B%7B%22num%22%3A70%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C54%2C230%2C0%5D).
+De DE1-SoC heeft maar liefst 72 General Purpose Input Output (GPIO) pinnen die je kunt gebruiken voor in- en output van digitale signalen (3.3 V). Deze pinnen zijn te vinden aan de rechterkant van het bord, als twee 40-pin headers. Zie [paragraaf 3.6.3 van de User Manual van de DE1-SoC](https://github.com/HR-ELEKTRO/hwp1/wiki/docs/DE1-SoC_User_manual_revh.pdf?rev=045cd17b00f5afc8095e7e8d1adb055678ae834e#%5B%7B%22num%22%3A70%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C54%2C230%2C0%5D).
 
-De linkse header is GPIO_0 genoemd en de rechtse header GPIO_1. De layout van de headers is te vinden in de [schematics van de DE1-SoC](https://bytebucket.org/HR_ELEKTRO/hwp01/wiki/docs/DE1-SoC_Schematics_revh.pdf#page=12
+De linkse header is GPIO_0 genoemd en de rechtse header GPIO_1. De layout van de headers is te vinden in de [schematics van de DE1-SoC](https://github.com/HR-ELEKTRO/hwp1/wiki/docs/DE1-SoC_Schematics_revh.pdf#page=12
 ) en hieronder weergegeven:
 
 ![GPIO_0 header](GPIO_0_schematic.png)
@@ -10,7 +10,7 @@ De linkse header is GPIO_0 genoemd en de rechtse header GPIO_1. De layout van de
 
 Naast de GPIO pinnen is er ook een 3.3 V voedingspin, een 5 V voedingspin en twee GND pinnen per header. De 5 V voeding kun je beter niet gebruiken omdat alle GPIO pinnen 3.3 V signalen verwachten.
 
-Als je de file [DE1_SoC.qsf](https://bitbucket.org/HR_ELEKTRO/hwp01/raw/master/progs/DE1_SoC.qsf) gebruikt, kun je de GPIO pinnen eenvoudig koppelen aan de I/O poortnamen van je top-level design.
+Als je de file [DE1_SoC.qsf](https://raw.githubusercontent.com/HR-ELEKTRO/hwp1/refs/heads/main/progs/DE1_SoC.qsf) gebruikt, kun je de GPIO pinnen eenvoudig koppelen aan de I/O poortnamen van je top-level design.
 
 Hier volgt een voorbeeld waarbij een led en twee drukknoppen worden aangesloten op de GPIO pinnen van de DE1-SoC. De led is aangesloten op GPIO_1(35) (pin 40 van de header). De drukknoppen zijn aangesloten op GPIO_1(34) (pin 39 van de header) en GPIO_1(33) (pin 38 van de header).
 
