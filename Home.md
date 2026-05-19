@@ -62,7 +62,7 @@ We maken bij HWP1 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.t
 
 ## Eindopdrachten
 
-Eindopdracht [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nakijkmodel_2025.pdf](beoordeling/Nakijkmodel_2025.pdf).
+Eindopdracht [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nakijkmodel_2026.pdf](beoordeling/Nakijkmodel_2026.pdf).
 
 ## Extra Informatie
 
