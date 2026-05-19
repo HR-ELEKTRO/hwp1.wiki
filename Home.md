@@ -2,14 +2,14 @@
 
 # Programmeerbare Hardware
 
-In dit repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de cursus HWP01 (Hardware Programming) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
+In dit repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de cursus HWP1 (Hardware Programming) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
 
-De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak, als je ons feedback wilt geven, een [issue](https://bitbucket.org/HR_ELEKTRO/hwp01/issues) aan.
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak, als je ons feedback wilt geven, een [issue](https://github.com/HR-ELEKTRO/hwp1/issues) aan.
 
 ## Cursushandleiding
 
-- [Cursushandleiding_HWP01_ebook.pdf](Cursushandleiding/Cursushandleiding_HWP01_ebook.pdf) om online te bekijken.
-- [Cursushandleiding_HWP01.pdf](Cursushandleiding/Cursushandleiding_HWP01.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_HWP10_ebook.pdf](Cursushandleiding/Cursushandleiding_HWP1_ebook.pdf) om online te bekijken.
+- [Cursushandleiding_HWP10.pdf](Cursushandleiding/Cursushandleiding_HWP10.pdf) om dubbelzijdig af te drukken.
 
 ## Voor je begint: pas je browserinstellingen aan!
 
@@ -21,7 +21,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 ## Benodigde software
 
-We maken bij HWP01 gebruik van de volgende software:
+We maken bij HWP1 gebruik van de volgende software:
 
 - Quartus Prime Lite Edition versie 18.1 met Cyclone V device support. Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
 - ModelSim - Intel FPGA Edition.
@@ -31,7 +31,7 @@ Hoe je deze software kunt installeren vind je [hier](installatie_software).
 
 ## Benodigde hardware
 
-We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=836). Deze krijg je te leen gedurende de hele minor.
+We maken bij HWP1 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=836). Deze krijg je te leen gedurende de hele minor.
 
 [DE1-SoC Board resources](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=836&PartNo=4)
 
@@ -53,11 +53,11 @@ We maken bij HWP01 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.
 
 | Week    | PowerPoint                                    | Pdf                                         | Opdrachten                                                                   | Opmerkingen en verwijzingen                               |
 | ------- | --------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------- |
-| 1       | [HWP01_WK1.pptx](presentaties/HWP01_WK1.pptx) | [HWP01_WK1.pdf](presentaties/HWP01_WK1.pdf) | [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) |                                                           |
-| 2       | [HWP01_WK2.pptx](presentaties/HWP01_WK2.pptx) | [HWP01_WK2.pdf](presentaties/HWP01_WK2.pdf) | [Assignments_Week_2.pdf](Assignments/Assignments_Week_2.pdf)                 |                                                           |
-| 3       | [HWP01_WK3.pptx](presentaties/HWP01_WK3.pptx) | [HWP01_WK3.pdf](presentaties/HWP01_WK3.pdf) | [Assignments_Week_3.pdf](Assignments/Assignments_Week_3.pdf)                 |                                                           |
-| 4       | [HWP01_WK4.pptx](presentaties/HWP01_WK4.pptx) | [HWP01_WK4.pdf](presentaties/HWP01_WK4.pdf) | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf)                 |                                                           |
-| 5       | [HWP01_WK5.pptx](presentaties/HWP01_WK5.pptx) | [HWP01_WK5.pdf](presentaties/HWP01_WK5.pdf) | [Assignments_Week_5.pdf](Assignments/Assignments_Week_5.pdf)                 | [fsm_egg_timer.vhd](uitleg/fsm_egg_timer.vhd)             |
+| 1       | [HWP1_WK1.pptx](presentaties/HWP1_WK1.pptx) | [HWP1_WK1.pdf](presentaties/HWP1_WK1.pdf) | [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) |                                                           |
+| 2       | [HWP1_WK2.pptx](presentaties/HWP1_WK2.pptx) | [HWP1_WK2.pdf](presentaties/HWP1_WK2.pdf) | [Assignments_Week_2.pdf](Assignments/Assignments_Week_2.pdf)                 |                                                           |
+| 3       | [HWP1_WK3.pptx](presentaties/HWP1_WK3.pptx) | [HWP1_WK3.pdf](presentaties/HWP1_WK3.pdf) | [Assignments_Week_3.pdf](Assignments/Assignments_Week_3.pdf)                 |                                                           |
+| 4       | [HWP1_WK4.pptx](presentaties/HWP1_WK4.pptx) | [HWP1_WK4.pdf](presentaties/HWP1_WK4.pdf) | [Assignments_Week_4.pdf](Assignments/Assignments_Week_4.pdf)                 |                                                           |
+| 5       | [HWP1_WK5.pptx](presentaties/HWP1_WK5.pptx) | [HWP1_WK5.pdf](presentaties/HWP1_WK5.pdf) | [Assignments_Week_5.pdf](Assignments/Assignments_Week_5.pdf)                 | [fsm_egg_timer.vhd](uitleg/fsm_egg_timer.vhd)             |
 | 6 t/m 8 |                                               |                                             | Zie: Eindopdrachten                                                          | In week 6 t/m 8 wordt geen nieuwe theorie meer behandeld. |
 
 ## Eindopdrachten
