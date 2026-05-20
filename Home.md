@@ -73,8 +73,8 @@ Eindopdracht [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nak
 - [Gebruik van de GPIO-pinnen van de DE1-SoC](GPIO.md).
 - Template voor een Finite State Machine: [FSM_template](uitleg/FSM_template.txt).
 - [Why latches are bad and how to avoid them](https://vhdlwhiz.com/why-latches-are-bad/).
-- [Understanding Metastability in FPGAs](https://www.altera.com/en_US/pdfs/literature/wp/wp-01082-quartus-ii-metastability.pdf).
-- [SignalTap Embedded Logic Analyzer](https://ftp.intel.com/Public/Pub/fpgaup/pub/Teaching_Materials/current/Tutorials/VHDL/SignalTap.pdf).
+- [Understanding Metastability in FPGAs](docs/wp-01082-quartus-ii-metastability.pdf).
+- [SignalTap Embedded Logic Analyzer](docs/SignalTap.pdf).
 - ...
 
 <!-- 
