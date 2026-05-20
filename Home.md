@@ -8,8 +8,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Cursushandleiding
 
-- [Cursushandleiding_HWP10_ebook.pdf](Cursushandleiding/Cursushandleiding_HWP1_ebook.pdf) om online te bekijken.
-- [Cursushandleiding_HWP10.pdf](Cursushandleiding/Cursushandleiding_HWP10.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_HWP1_ebook.pdf](Cursushandleiding/Cursushandleiding_HWP1_ebook.pdf) om online te bekijken.
+- [Cursushandleiding_HWP1.pdf](Cursushandleiding/Cursushandleiding_HWP1.pdf) om dubbelzijdig af te drukken.
 
 ## Voor je begint: pas je browserinstellingen aan!
 
