@@ -8,8 +8,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Cursushandleiding
 
-- [Cursushandleiding_HWP1_ebook.pdf](Cursushandleiding/Cursushandleiding_HWP1_ebook.pdf) om online te bekijken.
-- [Cursushandleiding_HWP1.pdf](Cursushandleiding/Cursushandleiding_HWP1.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_HWP10_ebook.pdf](Cursushandleiding/Cursushandleiding_HWP10_ebook.pdf) om online te bekijken.
+- [Cursushandleiding_HWP10.pdf](Cursushandleiding/Cursushandleiding_HWP10.pdf) om dubbelzijdig af te drukken.
 
 ## Voor je begint: pas je browserinstellingen aan!
 
@@ -23,7 +23,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 We maken bij HWP1 gebruik van de volgende software:
 
-- Quartus Prime Lite Edition versie 18.1 met Cyclone V device support. Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC10 nodig hebben.
+- Quartus Prime Lite Edition versie 18.1 met Cyclone V device support. Let op! Dit is niet de laatste versie, maar we gebruiken deze versie omdat we die bij het vervolgvak CSC1 nodig hebben.
 - ModelSim - Intel FPGA Edition.
 - Intel FPGA Academic Program.
 
@@ -41,8 +41,6 @@ We maken bij HWP1 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.t
 - [DE1-SoC Schematics revisie G](docs/DE1-SoC_Schematics_revf.pdf) borden 16 t/m 50.
 - [DE1-SoC User Manual revisie H](docs/DE1-SoC_User_manual_revh.pdf) borden 51 t/m 75.
 - [DE1-SoC Schematics revisie H](docs/DE1-SoC_Schematics_revh.pdf) borden 51 t/m 75.
-
-
 
 ## Lab Work Handbook
 
@@ -66,11 +64,11 @@ Eindopdracht [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nak
 
 ## Extra Informatie
 
-- [Een project kopiëren in Quartus](Quartus_copy_project.md)
-- [Informatie over het runnen van ModelSim vanuit Quartus](Integratie_quartus_met_modelsim.md).
-- [Informatie over werken met VHDL in Visual Studio Code](integratie_vscode_met_modelsim.md).
+- [Een project kopiëren in Quartus](Quartus_copy_project)
+- [Informatie over het runnen van ModelSim vanuit Quartus](Integratie_quartus_met_modelsim).
+- [Informatie over werken met VHDL in Visual Studio Code](integratie_vscode_met_modelsim).
 - FPGA pin assignments "made easy" : [DE1_SoC.qsf](https://raw.githubusercontent.com/HR-ELEKTRO/hwp1/refs/heads/main/progs/DE1_SoC.qsf). Te gebruiken om de I/O poortnamen van je top-level design te koppelen aan de pinnen van je FPGA.
-- [Gebruik van de GPIO-pinnen van de DE1-SoC](GPIO.md).
+- [Gebruik van de GPIO-pinnen van de DE1-SoC](GPIO).
 - Template voor een Finite State Machine: [FSM_template](uitleg/FSM_template.txt).
 - [Why latches are bad and how to avoid them](https://vhdlwhiz.com/why-latches-are-bad/).
 - [Understanding Metastability in FPGAs](docs/wp-01082-quartus-ii-metastability.pdf).
