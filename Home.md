@@ -40,7 +40,7 @@ We maken bij HWP1 gebruik van de [DE1-SoC van Terasic](https://www.terasic.com.t
 
 ## Lab Work Handbook
 
-- [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook.pdf) om online te bekijken.
+- [Lab_Work_Handbook_ebook.pdf](Lab_Work_Handbook/Lab_Work_Handbook_ebook.pdf) om online te bekijken.
 - [Lab_Work_Handbook.pdf](Lab_Work_Handbook/Lab_Work_Handbook.pdf) om dubbelzijdig af te drukken.
 
 ## Weekplanning
