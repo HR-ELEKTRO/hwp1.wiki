@@ -13,49 +13,53 @@ Deze *Integrated Development Environment* (IDE) ga je gebruiken hardware te conf
 Je kunt deze IDE gebruiken onder Windows en Linux.
 Deze handleiding beschrijft hoe je Quartus installeert op Windows.
 
-1. Download de installatiebestanden *cyclonev-18.1.0.625.qdz* en *QuartusLiteSetup-18.1.0.625-windows.exe* vanuit de map *Gedeeld/Shared* van het MS-Team voor HWP1.
+1. Selecteer de installatiebestanden *cyclonev-18.1.0.625.qdz* en *QuartusLiteSetup-18.1.0.625-windows.exe* vanuit de map *Gedeeld/Shared* van het MS-Team voor HWP1.
 
 ![](Install_Quartus_18_1_00.png)
 
-2. Als je deze bestanden selecteert en op Downloaden klikt, dan worden deze bestanden ingepakt in een zip-file en gedownload. Pak de zip-file uit in een willekeurige directory.
+2. Als je op de drie puntjes klikt en vervolgens op Downloaden klikt, dan worden deze bestanden ingepakt in een zip-file en gedownload. 
+
+![](Install_Quartus_18_1_00a.png)
+
+3. Pak de zip-file uit in een willekeurige directory.
 
 ![](Install_Quartus_18_1_01.png)
 
-3. Voer het bestand *QuartusLiteSetup-18.1.0.625-windows.exe* uit.
+4. Voer het bestand *QuartusLiteSetup-18.1.0.625-windows.exe* uit.
 
 ![](Install_Quartus_18_1_02.png)
 
-4. Klik op *Next*.
+5. Klik op *Next*.
 
 ![](Install_Quartus_18_1_03.png)
 
-5. Accepteer de licentieovereenkomst en klik op *Next*.
+6. Accepteer de licentieovereenkomst en klik op *Next*.
 
 ![](Install_Quartus_18_1_04.png)
 
-6. Accepteer het voorgestelde installatiedirectory door op *Next* te klikken.
+7. Accepteer het voorgestelde installatiedirectory door op *Next* te klikken.
    Wij adviseren je om het default gekozen directory te gebruiken.
    Let er, als je zelf een installatiedirectory opgeeft, op dat er **geen spaties** in de padnaam mogen voorkomen!
 
 ![](Install_Quartus_18_1_05.png)
 
-7. Klik op *Next*.
+8. Klik op *Next*.
 
 ![](Install_Quartus_18_1_06.png)
 
-8. Klik op *Next*. Tijd voor koffie!
+9. Klik op *Next*. Tijd voor koffie!
 
 ![](Install_Quartus_18_1_07.png)
 
-9. Klik op *Finish* om de installatie af te ronden. De USB-Blaster driver wordt nu geïnstalleerd.
+10. Klik op *Finish* om de installatie af te ronden. De USB-Blaster driver wordt nu geïnstalleerd.
 
 ![](Install_Quartus_18_1_08.png)
 
-10. Klik op *Volgende*.
+11. Klik op *Volgende*.
 
 ![](Install_Quartus_18_1_09.png)
 
-11. Klik op Voltooien.
+12. Klik op Voltooien.
 
 Als Quartus correct opstart, dan kun je het programma afsluiten. Vraag bij installatieproblemen om hulp van je docent.
 
