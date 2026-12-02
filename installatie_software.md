@@ -4,130 +4,88 @@ Op deze pagina vind je een beknopte handleiding om de voor HWP1 benodigde softwa
 
 De volgende software moet geïnstalleerd worden.
 
-- Quartus Prime Lite Edition **versie 18.1**.
-- ModelSim - Intel FPGA Edition **versies 18.1**.
-- Intel University Program Design Suite.
+- Quartus Prime Lite Edition **versie 25.1**.
+  Deze *Integrated Development Environment* (IDE) ga je gebruiken hardware te configureren op de FPGA van het DE1-SoC board.
+- Questa - Intel FPGA Edition **versies 25.1**.
+  Deze *Simulatie tool* ga je gebruiken om de VHDL-code, waarmee je de hardware op de FPGA van het DE1-SoC board gaat configureren, te ontwikkelen en te testen.
 
-## Quartus Prime Lite Edition
-Deze *Integrated Development Environment* (IDE) ga je gebruiken hardware te configureren op de FPGA van het DE1-SoC board.
-Je kunt deze IDE gebruiken onder Windows en Linux.
-Deze handleiding beschrijft hoe je Quartus installeert op Windows.
+## Installatiebestand downloaden
 
-1. Selecteer de installatiebestanden *cyclonev-18.1.0.625.qdz* en *QuartusLiteSetup-18.1.0.625-windows.exe* vanuit de map *Gedeeld/Shared* van het MS-Team voor HWP1.
+Het benodigde installatiebestand kun je zelf downloaden van de [Altera website](https://www.altera.com/downloads/fpga-development-tools/quartus-prime-lite-edition-design-software-version-25-1-windows) of via de volgende link:
 
-![](Install_Quartus_18_1_00.png)
+- voor Windows: [qinst-lite-windows-25.1std-1129.exe](https://hrnl-my.sharepoint.com/:u:/g/personal/brojz_hr_nl/IQCHmqJZ3JrxRoxY-qUqWGpRAdJKu97sj_leZebQxClJPfI?e=CuV3No)
+- voor Linux: [qinst-lite-linux-25.1std-1129.run](https://hrnl-my.sharepoint.com/:u:/g/personal/brojz_hr_nl/IQD27Ovhz_kdQZ4vgyQcpJyzAU2NghzVffGLtfbNKyh1zIc?e=IRaR9)
 
-2. Als je op de drie puntjes klikt en vervolgens op Downloaden klikt, dan worden deze bestanden ingepakt in een zip-file en gedownload. 
+## Installatie bestand uitvoeren
 
-![](Install_Quartus_18_1_00a.png)
+1. Voer het installatiebestand uit en zet de vinkjes als volgt:
 
-3. Pak de zip-file uit in een willekeurige directory.
+    ![](Install_Quartus_25_1_01.png)
 
-![](Install_Quartus_18_1_01.png)
+2. Klik vervolgens op *Download & Install*. Tijd voor koffie!
 
-4. Voer het bestand *QuartusLiteSetup-18.1.0.625-windows.exe* uit.
+## Licentie aanvragen
 
-![](Install_Quartus_18_1_02.png)
+Om Questa - Altera FPGA Starter Edition te kunnen gebruiken moet je een gratis licentie aanvragen. 
+Bij de vervolgcursus CSC1 heb je ook een licentie nodig voor de Nios V softcore processor. 
+Het is handig om deze licentie nu meteen aan te vragen.
 
-5. Klik op *Next*.
+1. Ga naar [https://www.altera.com/](https://www.altera.com/) en klik op poppetje rechtsboven om in te loggen of om een account aan te maken.
 
-![](Install_Quartus_18_1_03.png)
+2. Type je hr-mailadres in.
 
-6. Accepteer de licentieovereenkomst en klik op *Next*.
+3. Vul je gegevens in en klik op *Create Account*.
 
-![](Install_Quartus_18_1_04.png)
+4. Klik op *Send Activation Token*.
 
-7. Accepteer het voorgestelde installatiedirectory door op *Next* te klikken.
-   Wij adviseren je om het default gekozen directory te gebruiken.
-   Let er, als je zelf een installatiedirectory opgeeft, op dat er **geen spaties** in de padnaam mogen voorkomen!
+5. Vul het token dat je via de mail hebt ontvangen in en klik op *Login*.
 
-![](Install_Quartus_18_1_05.png)
+6. Klik onder de tegel *Self Service Licensing Center* op *Access Portal*.
 
-8. Klik op *Next*.
+7. Klik op *Sign up for Evaluation or No-Cost Licenses*.
 
-![](Install_Quartus_18_1_06.png)
+8. Zet de vinkje als volgt:
 
-9. Klik op *Next*. Tijd voor koffie!
+    ![](Install_Quartus_25_1_02.png)
 
-![](Install_Quartus_18_1_07.png)
+9.  Klik rechtsonder op *Next*.
 
-10. Klik op *Finish* om de installatie af te ronden. De USB-Blaster driver wordt nu geïnstalleerd.
+10. Klik op de knop *+New Computer*.
 
-![](Install_Quartus_18_1_08.png)
+11. Vul de gegevens in en klik op *Save*.
 
-11. Klik op *Volgende*.
+12. Zet een vinkje bij *I have read and agree to Altera’s Privacy Notice and Terms of Use*.
 
-![](Install_Quartus_18_1_09.png)
+13. Klik op de knop *Generate*.
 
-12. Klik op Voltooien.
+14. Na verloop van tijd ontvang je een mail met daarin het licentiebestand. Sla dit bestand op in een map op je computer.
+Bijvoorbeeld in `C:\altera_lite\25.1std`
 
-Als Quartus correct opstart, dan kun je het programma afsluiten. Vraag bij installatieproblemen om hulp van je docent.
+## Licentie activeren
 
-## ModelSim - Intel FPGA Edition
+1. Open Quartus Prime Lite Edition om de Nios V licentie te activeren.
 
-Deze *Simulatie tool* ga je gebruiken om de VHDL-code, waarmee je de hardware op de FPGA van het DE1-SoC board gaat configureren, te ontwikkelen en te testen.
+2. Klik op *Tools* en vervolgens op *License Setup*.
 
-1. Download het installatiebestand *ModelSimSetup-18.1.0.625-windows.exe* vanuit de map *Gedeeld/Shared* van het MS-Team voor HWP1.
+3. Vul bij *Licence file:* het pad in naar het licentiebestand dat je zojuist hebt opgeslagen.
 
-2. Voer het bestand *ModelSimSetup-18.1.0.625-windows.exe* uit.
+    ![](Install_Quartus_25_1_03.png)
 
-![](Install_ModelSim_18_1_01.png)
+4. Klik op *OK*.
 
-3. Klik op *Next*.
+5. Sluit Quartus Prime Lite Edition af.
 
-![](Install_ModelSim_18_1_02.png)
+6. Open een command prompt (Windows Terminal) en voer het volgende commando uit:
 
-4. Selecteer *ModelSim - Intel FPGA Starter Edition* en klik op *Next*.
+    ```
+    setx SALT_LICENSE_SERVER <path_to_license_file>
+    ```
 
-![](Install_ModelSim_18_1_03.png)
+    Waarbij je `<path_to_license_file>` vervangt door het pad naar het licentiebestand dat je zojuist hebt opgeslagen. Bijvoorbeeld:
 
-5. Accepteer de licentieovereenkomst en klik op *Next*.
+    ```
+    setx SALT_LICENSE_SERVER C:\altera_lite\25.1std\LR-211041_License.dat
+    ```
 
-![](Install_ModelSim_18_1_04.png)
-
-6. Accepteer het voorgestelde installatiedirectory door op *Next* te klikken.
-   Wij adviseren je om het default gekozen directory te gebruiken.
-   Let er, als je zelf een installatiedirectory opgeeft, op dat er **geen spaties** in de padnaam mogen voorkomen!
-
-![](Install_ModelSim_18_1_05.png)
-
-7. Klik op *Next* om de installatie te starten.
-
-![](Install_ModelSim_18_1_06.png)
-
-Klik op *Finish* om de installatie af te ronden.
-
-## Intel University Program Design Suite
-
-In deze design suite zijn componenten te vinden die je pas bij het vervolgvak van HWP1 genaamd [CSC1](https://github.com/HR-ELEKTRO/csc1/wiki) nodig hebt. Het is handig om deze software nu alvast te installeren.
-
-1. Download het installatiebestand *intel_fpga_upds_setup.exe* vanuit de map *Gedeeld/Shared* van het MS-Team voor HWP1.
-   
-2. Voer het bestand *intel_fpga_upds_setup.exe* uit.
-
-![](Install_UP_18_1_01.png)
-
-3. Klik op *Next*.
-
-![](Install_UP_18_1_02.png)
-
-4. Accepteer de licentieovereenkomst en klik op *Next*.
-
-![](Install_UP_18_1_03.png)
-
-5. Accepteer het voorgestelde installatiedirectory door op *Next* te klikken.
-   Als je Quartus in een ander directory hebt geïnstalleerd, dan moet je hier dat directory opgeven!
-
-![](Install_UP_18_1_04.png)
-
-Selecteer onder *Computer Systems* **alleen** de *DE1-SoC* en klik op *Install* om de installatie te starten.
-
-![](Install_UP_18_1_05.png)
-
-Klik op *Next*.
-
-![](Install_UP_18_1_06.png)
-
-Klik op *Finish* om de installatie af te ronden.
-
+7. Als de licentie goed geactiveerd is, dan kun je nu Questa Altera FPGA Edition openen.
 
