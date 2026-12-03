@@ -44,5 +44,5 @@ Het is soms toch nodig om de uitvoer van een testbench te kunnen bekijken in Que
 
 ### Extra informatie
 
-Zie hier voor meer informatie over gebruik van Questa via de command prompt:
+Zie hier voor meer informatie over gebruik van Questa (Questa kent dezelfde commando's als ModelSim) via de command prompt:
 [https://vhdlwhiz.com/the-modelsim-commands-you-need-to-know/](https://vhdlwhiz.com/the-modelsim-commands-you-need-to-know/)
