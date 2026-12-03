@@ -62,7 +62,7 @@ Eindopdracht [Assignments_Final.pdf](Assignments/Assignments_Final.pdf) met [Nak
 
 - [Een project kopiëren in Quartus](Quartus_copy_project)
 - [Informatie over het runnen van Questa vanuit Quartus](Integratie_quartus_met_questa).
-- [Informatie over werken met VHDL in Visual Studio Code](integratie_vscode_met_modelsim).
+- [Informatie over werken met VHDL in Visual Studio Code](integratie_vscode_met_questa).
 - FPGA pin assignments "made easy" : [DE1_SoC.qsf](https://raw.githubusercontent.com/HR-ELEKTRO/hwp1/refs/heads/main/progs/DE1_SoC.qsf). Te gebruiken om de I/O poortnamen van je top-level design te koppelen aan de pinnen van je FPGA.
 - [Gebruik van de GPIO-pinnen van de DE1-SoC](GPIO).
 - Template voor een Finite State Machine: [FSM_template](uitleg/FSM_template.txt).
